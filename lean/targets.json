@@ -9,5 +9,34 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-104443-1BDC-ErdosPomeranceExactlyOneUpperHalfPrimeDivisor",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "fdd805389d97e3063e9746b0f289897799cf4a3f9f193b7c935b9d43b8588aba",
+      "source": {
+        "revision": "e4423209f5ec08ee2bc7ba55d72ee540bb92876e",
+        "path": "README.md",
+        "sha256": "8fc36eaa2149e48df47f4dd59b8aeea180efc23e8b86cd1be56ed85f1dca3e7f",
+        "authors": [
+          "Paul Erdős",
+          "Carl Pomerance"
+        ],
+        "locator": "Section 6 (Other Problems), printed p. 160 (PDF p. 14), first question in the paragraph beginning “Is it true that for a large enough c” after the discussion of (19) and (20).",
+        "prior_credit": "Paul Erdős and Carl Pomerance posed the exact question in their 1980 paper. Thomas F. Bloom’s indexed entry 711 gives context on the distinct-multiples problem."
+      },
+      "reading": {
+        "en": {
+          "statement": "Do there exist positive integers $C$ and $n_0$, with $n_0\\geq 2$, such that for every integer $n\\geq n_0$ and every positive integer $m$, there is a natural number $a$ with $m<a\\leq m+Cn$ for which there is exactly one prime $p$ satisfying $n<2p$, $p\\leq n$, and $p\\mid a$?",
+          "title": "Exactly one upper-half prime divisor in every interval of linear length",
+          "value": "The frozen proposition asks whether one uniform linear length bound guarantees an integer with exactly one upper-half prime divisor in every interval in the stated domain. It admits either a proof or a disproof."
+        },
+        "zh": {
+          "statement": "是否存在正整数 $C$ 和 $n_0$，且 $n_0\\geq 2$，使得对每个整数 $n\\geq n_0$ 和每个正整数 $m$，都有一个自然数 $a$ 满足 $m<a\\leq m+Cn$，且恰有一个素数 $p$ 同时满足 $n<2p$、$p\\leq n$ 和 $p\\mid a$？",
+          "title": "每个线性长度区间是否都含有仅被一个上半段素数整除的整数",
+          "value": "固定命题询问同一线性长度界能否保证指定范围内的每个区间都含有一个恰有单一上半段素因子的整数。该命题可以证明，也可以否证。"
+        }
+      }
+    }
+  }
 }
